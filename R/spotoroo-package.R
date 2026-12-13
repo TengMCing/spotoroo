@@ -1,4 +1,5 @@
 #' @keywords internal
+#' @useDynLib spotoroo, .registration = TRUE
 "_PACKAGE"
 
 ## usethis namespace: start

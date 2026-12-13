@@ -5,6 +5,13 @@ inst/doc
 doc
 Meta
 
+# Compiled code
+src/*.o
+src/*.so
+src/*.dll
+src/*.dylib
+*.tar.gz
+
 .Renviron
 
 .Rprofile

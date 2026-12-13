@@ -1,3 +1,30 @@
+# spotoroo (development version)
+
+* `hotspot_cluster()` is much faster. The two per-window steps that dominated
+  the running time are now carried out in C (via `.Call()`, registered in
+  `src/init.c`), while the R interface and the returned object are unchanged.
+
+    - `local_clustering()` (`src/local_clustering.c`) indexes the hot spots of
+      a window on a grid of cells the size of `adjDist`, so each hot spot only
+      searches its neighbouring cells instead of the whole window. This removes
+      the quadratic dependence on the number of hot spots in a window.
+    - `update_membership()` (`src/update_membership.c`) buckets the
+      already-labelled hot spots of a window by local cluster once, instead of
+      rebuilding that list for every newly labelled hot spot.
+
+  On a data set of 75,936 hot spots the clustering now takes about 2.4 seconds
+  instead of 159 seconds (about 58x faster), and the clusters, ignition points
+  and all other returned values are identical to those of the previous version.
+  The distance used to compare hot spots is the same "cheap" measure of
+  `geodist` that `dist_point_to_vector()` uses, computed directly in C.
+
+* Added `tests/testthat/test-local_clustering.R`, which checks the grid-based
+  search against a brute-force reference computed with
+  `dist_point_to_vector()` on synthetic and real windows.
+
+* Removed the internal functions `nearby_hotspot()` and
+  `local_clustering_density()`, which were no longer used.
+
 # spotoroo 0.1.6
 
 * Fixed a bug in `hotspot_cluster()` that reported an incorrect package version.
