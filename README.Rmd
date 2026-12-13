@@ -132,3 +132,13 @@ plot(result, "timeline",
      mainBreak = "1 week")
 ```
 
+## Citation
+
+If you use `spotoroo` in your research, please cite the paper:
+
+> Li, W., Dodwell, E., & Cook, D. (2023). A Clustering Algorithm to
+> Organize Satellite Hotspot Data for the Purpose of Tracking Bushfires
+> Remotely. *The R Journal*, 15(1), 17–33.
+> <https://doi.org/10.32614/RJ-2023-022>
+
+The BibTeX entry is available from R with `citation("spotoroo")`.

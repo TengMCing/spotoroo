@@ -85,7 +85,7 @@ result <- hotspot_cluster(hotspots,
                           timeUnit = "h",
                           timeStep = 1)
 #> 
-#> ──────────────────────────────── SPOTOROO 0.1.5 ────────────────────────────────
+#> ──────────────────────────────── SPOTOROO 0.1.6 ────────────────────────────────
 #> 
 #> ── Calling Core Function : `hotspot_cluster()` ──
 #> 
@@ -107,8 +107,8 @@ result <- hotspot_cluster(hotspots,
 #> ℹ average hot spots : 176.7
 #> ℹ average duration : 131.9 hours
 #> 
-#> ── Time taken = 0 mins 1 sec for 1070 hot spots
-#> ℹ 0.001 secs per hot spot
+#> ── Time taken = 0 mins 0 secs for 1070 hot spots
+#> ℹ 0 secs per hot spot
 #> 
 #> ────────────────────────────────────────────────────────────────────────────────
 
@@ -216,3 +216,14 @@ plot(result, "timeline",
 ```
 
 <img src="man/figures/README-unnamed-chunk-9-1.png" width="70%" height="70%" />
+
+## Citation
+
+If you use `spotoroo` in your research, please cite the paper:
+
+> Li, W., Dodwell, E., & Cook, D. (2023). A Clustering Algorithm to
+> Organize Satellite Hotspot Data for the Purpose of Tracking Bushfires
+> Remotely. *The R Journal*, 15(1), 17–33.
+> <https://doi.org/10.32614/RJ-2023-022>
+
+The BibTeX entry is available from R with `citation("spotoroo")`.
