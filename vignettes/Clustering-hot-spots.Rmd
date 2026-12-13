@@ -233,11 +233,11 @@ We first set `minPts = 4` and `minTime = 3`. You could set different values for 
 
 We then could do a grid search for `activeTime` and `adjDist` in a sensible range. Here, we set `adjDist` $\in$ `[500,1000,1500,2000,2500,3000,3500,4000]` and `activeTime` $\in$ `[6,12,18,24,30,36,42,48]`. For each pair of `activeTime` and `adjDist`, we record the proportion of noise as the metric for comparison.
 
-The following code does the calculation. It may takes around 10 minutes to run. You could have a try if you like. 
+The following code does the calculation. It may take around a few minutes to run. You could have a try if you like. 
 
 ```r
 # NOT RUN
-# NOTICE: MAY TAKE AROUND 10 MINS TO RUN THIS CODE BLOCK
+# NOTICE: MAY TAKE AROUND A FEW MINUTES TO RUN THIS CODE BLOCK
 noise_prop <- c()
 
 for (adjDist in seq(500, 4000, 500)) {
