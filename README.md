@@ -5,9 +5,10 @@
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/TengMCing/spotoroo/workflows/R-CMD-check/badge.svg)](https://github.com/TengMCing/spotoroo/actions)
-[![Codecov test
-coverage](https://codecov.io/gh/TengMCing/spotoroo/branch/master/graph/badge.svg)](https://app.codecov.io/gh/TengMCing/spotoroo?branch=master)
+[![CRAN
+status](https://www.r-pkg.org/badges/version/spotoroo)](https://CRAN.R-project.org/package=spotoroo)
+[![GitHub
+release](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/repos/TengMCing/spotoroo/releases/latest&query=%24.tag_name&label=GitHub&logo=github&color=181717&cacheSeconds=3600)](https://github.com/TengMCing/spotoroo/releases)
 <!-- badges: end -->
 
 ## Overview
@@ -85,7 +86,7 @@ result <- hotspot_cluster(hotspots,
                           timeUnit = "h",
                           timeStep = 1)
 #> 
-#> ──────────────────────────────── SPOTOROO 0.2.0 ────────────────────────────────
+#> ──────────────────────────────── SPOTOROO 0.1.6 ────────────────────────────────
 #> 
 #> ── Calling Core Function : `hotspot_cluster()` ──
 #> 
@@ -122,7 +123,7 @@ You can make a summary of the clustering results.
 ``` r
 summary(result)
 #> 
-#> ──────────────────────────────── SPOTOROO 0.2.0 ────────────────────────────────
+#> ──────────────────────────────── SPOTOROO 0.1.4 ────────────────────────────────
 #> 
 #> ── Calling Core Function : `summary_spotoroo()` ──
 #> 
