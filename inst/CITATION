@@ -1,7 +1,17 @@
+citHeader("To cite spotoroo in publications use:")
+
 bibentry(
-  bibtype = "misc",
-  author = "Weihao Li, Dianne Cook, Emily Dodwell",
-  title = "spotoroo: Spatiotemporal Clustering of Satellite Hot Spot Data",
-  year = "2021",
-  url = "https://CRAN.R-project.org/package=spotoroo"
+  bibtype = "article",
+  key = "RJ-2023-022",
+  author = c(person("Weihao", "Li"),
+             person("Emily", "Dodwell"),
+             person("Dianne", "Cook")),
+  title = "A Clustering Algorithm to Organize Satellite Hotspot Data for the Purpose of Tracking Bushfires Remotely",
+  journal = "The R Journal",
+  year = "2023",
+  volume = "15",
+  number = "1",
+  pages = "17--33",
+  doi = "10.32614/RJ-2023-022",
+  issn = "2073-4859"
 )
