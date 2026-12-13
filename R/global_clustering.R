@@ -46,12 +46,15 @@ global_clustering <- function(lon, lat, timeID, activeTime, adjDist) {
                                    total = max(timeID))
   pb$tick(0)
 
+  # prepared once instead of rescanning `timeID` at every timestamp
+  time_index <- prepare_time_index(timeID)
+
   for (t in 1:max(timeID)) {
 
     pb$tick(1)
 
     # find hot spots in the current interval
-    indexes <- define_interval(timeID, t, activeTime)
+    indexes <- define_interval(timeID, t, activeTime, time_index)
 
     # safety checks
     if (is.null(indexes)) next

@@ -11,9 +11,13 @@
     - `update_membership()` (`src/update_membership.c`) buckets the
       already-labelled hot spots of a window by local cluster once, instead of
       rebuilding that list for every newly labelled hot spot.
+    - `define_interval()` no longer scans the whole `timeID` vector for every
+      time index. The hot spots of an interval are now read from an index
+      prepared once (`prepare_time_index()`), which turns each lookup into a
+      slice of a sorted order plus a sort.
 
-  On a data set of 75,936 hot spots the clustering now takes about 2.4 seconds
-  instead of 159 seconds (about 58x faster), and the clusters, ignition points
+  On a data set of 75,936 hot spots the clustering now takes about 1 second
+  instead of 159 seconds (about 150x faster), and the clusters, ignition points
   and all other returned values are identical to those of the previous version.
   The distance used to compare hot spots is the same "cheap" measure of
   `geodist` that `dist_point_to_vector()` uses, computed directly in C.
