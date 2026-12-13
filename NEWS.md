@@ -1,4 +1,4 @@
-# spotoroo (development version)
+# spotoroo 0.2.0
 
 * `hotspot_cluster()` is much faster. The two per-window steps that dominated
   the running time are now carried out in C (via `.Call()`, registered in

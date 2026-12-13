@@ -85,7 +85,7 @@ result <- hotspot_cluster(hotspots,
                           timeUnit = "h",
                           timeStep = 1)
 #> 
-#> ──────────────────────────────── SPOTOROO 0.1.6 ────────────────────────────────
+#> ──────────────────────────────── SPOTOROO 0.2.0 ────────────────────────────────
 #> 
 #> ── Calling Core Function : `hotspot_cluster()` ──
 #> 
@@ -122,7 +122,7 @@ You can make a summary of the clustering results.
 ``` r
 summary(result)
 #> 
-#> ──────────────────────────────── SPOTOROO 0.1.4 ────────────────────────────────
+#> ──────────────────────────────── SPOTOROO 0.2.0 ────────────────────────────────
 #> 
 #> ── Calling Core Function : `summary_spotoroo()` ──
 #> 
